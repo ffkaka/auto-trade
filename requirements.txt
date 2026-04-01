@@ -1,0 +1,14 @@
+requests>=2.31.0
+websockets>=12.0
+pyyaml>=6.0
+python-dotenv>=1.0
+pandas>=2.0
+numpy>=1.26
+mplfinance>=0.12.9b0
+matplotlib>=3.8
+plotly>=5.18
+dash>=2.14
+ta>=0.11
+apscheduler>=3.10
+pytz>=2024.1
+pytest>=7.4

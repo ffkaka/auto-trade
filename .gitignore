@@ -1,0 +1,29 @@
+# 민감한 설정 파일
+config/.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# 데이터 캐시
+data/cache/
+*.parquet
+*.csv
+
+# 차트 출력
+*.png
+*.jpg
+*.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
